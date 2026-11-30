@@ -1,0 +1,42 @@
+@import url("./theme.css");
+
+body {
+  margin: 0;
+  background-color: var(--base);
+  color: var(--text);
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--overlay);
+}
+
+header nav,
+main {
+  max-width: 70ch;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+header nav {
+  padding-block: 0.75rem;
+}
+
+header nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-block: 2rem;
+}
+
+a {
+  color: var(--pine);
+}
