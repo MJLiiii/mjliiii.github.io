@@ -10,51 +10,25 @@ body {
 
 a {
     color: var(--pine);
-}
-
-header {
-    background-color: var(--surface);
-    border-bottom: 1px solid var(--overlay);
-}
-
-.site-header {
-    max-width: 72rem;
-    margin-inline: auto;
-    padding: 1rem clamp(1rem, 4vw, 2rem);
-}
-
-.site-header ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem clamp(1.5rem, 3.5vw, 2.5rem);
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.site-header a {
-    font-size: 1.125rem;
-    color: var(--text);
-    text-decoration: none;
-}
-
-.site-header a[aria-current="page"] {
-    color: var(--pine);
-    font-weight: bold;
-}
-
-.site-header a:hover,
-.site-header a:focus-visible {
-    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 main {
     max-width: 70ch;
     margin-inline: auto;
-    padding: 2rem 1rem;
+    padding: 3rem 1rem;
 }
 
 .home-title {
     text-align: center;
+}
+
+h2 {
+    margin-top: 2.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--overlay);
+}
+
+.back {
+    margin: 0;
 }
